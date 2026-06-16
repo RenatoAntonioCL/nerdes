@@ -4,7 +4,7 @@ HOW_I_WORK_VERSION: 0.3.0
 
 ## Current state
 
-Landing page estática lista y funcional. Muestra el ícono, nombre, tagline, sección about y botón CTA. El botón apunta a `https://tally.so` como placeholder — falta el link real del formulario.
+Landing page estática lista y funcional. Muestra el ícono, nombre, tagline, sección about y botón CTA apuntando al formulario de postulación en Tally.so. Desplegada en https://nerdes.vercel.app.
 
 ## In progress
 
@@ -13,9 +13,7 @@ Landing page estática lista y funcional. Muestra el ícono, nombre, tagline, se
 
 ## Known issues
 
-- El link del CTA apunta a `https://tally.so` en vez del formulario real de postulación
 - El dominio nerdes.net aún no está registrado en NIC Chile
-
 ## Working conventions
 
 - Todo el contenido en español neutro
@@ -26,7 +24,5 @@ Landing page estática lista y funcional. Muestra el ícono, nombre, tagline, se
 
 ## Next steps
 
-1. Crear formulario de postulación en Tally.so
-2. Reemplazar el link del CTA con el formulario real
-3. Registrar nerdes.net en NIC Chile
-4. Configurar proyecto en Vercel y conectar dominio
+1. Registrar nerdes.net en NIC Chile
+2. Conectar dominio nerdes.net a Vercel
