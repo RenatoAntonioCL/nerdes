@@ -5,6 +5,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) — Semantic Ve
 
 ## [Unreleased]
 
+### Changed
+- CTA conectado al formulario real de postulación en Tally.so
+
 ### Added
 - Landing page estática inicial (index.html + nerdes.png)
 - Estructura de repositorio según metodología how-i-work
